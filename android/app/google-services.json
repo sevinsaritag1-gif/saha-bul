@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "801839909062",
+    "project_id": "saha-bul-c4d7b",
+    "storage_bucket": "saha-bul-c4d7b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:801839909062:android:700312287a301eb5db6fc7",
+        "android_client_info": {
+          "package_name": "com.example.saha_bul"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDcw_RsLkZg99_S8AY008rh5S_zUEtlYgo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
